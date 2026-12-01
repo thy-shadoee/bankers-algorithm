@@ -171,7 +171,9 @@ def check_request(total, allocation, max_matrix, need, available):
 
 
 def main():
-    print("Banker's Algorithm")
+    print("============================")
+    print("BANKER'S ALGORITHM SIMULATOR")
+    print("============================")
 
     process_count = int(input("Enter number of processes: "))
     resource_count = int(input("Enter number of resource types: "))
